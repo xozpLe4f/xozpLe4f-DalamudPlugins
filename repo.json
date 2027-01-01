@@ -3,7 +3,7 @@
     "Author": "xozpLe4f",
     "Name": "DamageWave",
     "InternalName": "DamageWave",
-    "AssemblyVersion": "1.22.0.0",
+    "AssemblyVersion": "1.25.0.0",
     "MinimumDalamudVersion": "15.0.5.0",
     "Description": "標準のダメージと回復の数字を、動きのある数字に置き換えます。変わるのは自分の画面の見た目だけです。\n\n「/dwave」で設定画面を開き、種類ごとの動き、色、大きさ、書体などを変えられます。「/dwave off」で標準の表示に戻ります。\n\nミス、無効、バフとデバフの文字は、標準の表示のままです。",
     "ApplicableVersion": "any",
@@ -26,14 +26,14 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/xozpLe4f/DamageWave",
     "IconUrl": "https://raw.githubusercontent.com/xozpLe4f/DamageWave/main/images/icon.png",
-    "Changelog": "・「叩きつける」以外の動きにも、残像を付けられるようにしました。最初はオフです。設定画面の「自分の攻撃」で、種類ごとにオンにできます。\n・数字の書体に「角ばった文字(細め)」を足しました。\n・保存済みの設定は、そのまま引き継がれます。残像も書体も、自分で選ばなければ今までの見た目のままです。",
+    "Changelog": "・自分が受けたダメージに、敵の技の名前を付けられるようにしました。最初はオフです。設定画面の「表示する数字」でオンにできます。\n・数字の書体に「シンプル」を足しました。初めて使う方は、この書体から始まります。\n・自分で選んだ色が、くすまず鮮やかに見えるようにしました。今までに選んだ色は、選び直すと変わります。\n・保存済みの設定は、そのまま引き継がれます。更新しただけでは、見た目は変わりません。",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798702412,
+    "LastUpdate": 1798794177,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.22.0/DamageWave.zip",
-    "DownloadLinkUpdate": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.22.0/DamageWave.zip",
-    "DownloadLinkTesting": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.22.0/DamageWave.zip"
+    "DownloadLinkInstall": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.25.0/DamageWave.zip",
+    "DownloadLinkUpdate": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.25.0/DamageWave.zip",
+    "DownloadLinkTesting": "https://github.com/xozpLe4f/DamageWave/releases/download/v1.25.0/DamageWave.zip"
   },
   {
     "Author": "xozpLe4f",
