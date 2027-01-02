@@ -102,5 +102,40 @@
     "DownloadLinkInstall": "https://github.com/xozpLe4f/CountdownFlare/releases/download/v1.1.0/CountdownFlare.zip",
     "DownloadLinkUpdate": "https://github.com/xozpLe4f/CountdownFlare/releases/download/v1.1.0/CountdownFlare.zip",
     "DownloadLinkTesting": "https://github.com/xozpLe4f/CountdownFlare/releases/download/v1.1.0/CountdownFlare.zip"
+  },
+  {
+    "Author": "xozpLe4f",
+    "Name": "HotbarGlass",
+    "InternalName": "HotbarGlass",
+    "AssemblyVersion": "1.0.0.0",
+    "MinimumDalamudVersion": "15.0.5.0",
+    "Description": "Covers the icons of your hotbars and the cross hotbar with glass. When you press one, by keyboard, gamepad, or mouse, it sinks like a button, glows, and sends out a ripple or a flash that is reflected in the icons around it. It only changes what you see.\n\nType /hglass to open the settings, where you can change the glass, the press effects, and the color of the light, and choose which hotbars to use. /hglass off brings back the standard look. You can switch between English and Japanese under \"language\".\n\nホットバーとクロスホットバーのアイコンに、ガラスをかぶせます。キーボード、パッド、マウスのどれで押しても、ボタンのように沈み、光り、波紋や閃光がまわりのアイコンに映り込みます。変わるのは自分の画面の見た目だけです。\n\n「/hglass」で設定画面を開き、ガラスの見た目、押したときの演出、光の色、使うホットバーを変えられます。「/hglass off」で標準の見た目に戻せます。言語は「language」で、日本語と英語を切り替えられます。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "hotbar",
+      "cross hotbar",
+      "ホットバー",
+      "クロスホットバー"
+    ],
+    "CategoryTags": [
+      "ui"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Makes your hotbar icons look like glass, and lets them sink, glow, and ripple when you press them. / ホットバーのアイコンをガラスのように見せ、押したときに沈む、光る、波紋が広がる演出を付けます。",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/xozpLe4f/HotbarGlass",
+    "IconUrl": "https://raw.githubusercontent.com/xozpLe4f/HotbarGlass/main/images/icon.png",
+    "Changelog": "The first release.\n\n最初の公開版です。",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798857366,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip",
+    "DownloadLinkUpdate": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip",
+    "DownloadLinkTesting": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip"
   }
 ]

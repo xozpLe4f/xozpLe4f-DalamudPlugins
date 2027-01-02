@@ -9,6 +9,7 @@ One URL for all of my Dalamud plugins for FFXIV. They only change what you see o
 | [DamageWave](https://github.com/xozpLe4f/DamageWave) | Replaces the standard damage and healing numbers with moving ones (Japanese only) |
 | [DebuffBand](https://github.com/xozpLe4f/DebuffBand) | Lists the debuffs on you with their names and effects |
 | [CountdownFlare](https://github.com/xozpLe4f/CountdownFlare) | Shows the battle countdown with moving effects and decimals |
+| [HotbarGlass](https://github.com/xozpLe4f/HotbarGlass) | Covers the hotbar icons with glass and adds effects when you press them |
 
 **The FFXIV User Agreement prohibits third-party tools.** Use these at your own risk, and read the page of each plugin first.
 
@@ -41,6 +42,7 @@ Please open an issue on the page of the plugin. The source code and license are 
 | [DamageWave](https://github.com/xozpLe4f/DamageWave) | 標準のダメージと回復の数字を、動きのある数字に置き換える |
 | [DebuffBand](https://github.com/xozpLe4f/DebuffBand) | 自分に付いたデバフの名前と効果を、画面に並べて表示する |
 | [CountdownFlare](https://github.com/xozpLe4f/CountdownFlare) | 戦闘開始カウントを、動きのある演出と小数点つきで表示する |
+| [HotbarGlass](https://github.com/xozpLe4f/HotbarGlass) | ホットバーのアイコンにガラスをかぶせ、押したときの演出を付ける |
 
 **FF14の利用規約は、外部ツールの使用を禁止しています。** 自己責任でお使いください。導入の前に、それぞれのページの注意も読んでください。
 
