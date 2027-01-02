@@ -10,6 +10,7 @@ One URL for all of my Dalamud plugins for FFXIV. They only change what you see o
 | [DebuffBand](https://github.com/xozpLe4f/DebuffBand) | Lists the debuffs on you with their names and effects |
 | [CountdownFlare](https://github.com/xozpLe4f/CountdownFlare) | Shows the battle countdown with moving effects and decimals |
 | [HotbarGlass](https://github.com/xozpLe4f/HotbarGlass) | Covers the hotbar icons with glass and adds effects when you press them |
+| [GaugeFlash](https://github.com/xozpLe4f/GaugeFlash) | Replaces the HP bar and cast bar of your target, with flashes and the exact remaining HP |
 
 **The FFXIV User Agreement prohibits third-party tools.** Use these at your own risk, and read the page of each plugin first.
 
@@ -43,6 +44,7 @@ Please open an issue on the page of the plugin. The source code and license are 
 | [DebuffBand](https://github.com/xozpLe4f/DebuffBand) | 自分に付いたデバフの名前と効果を、画面に並べて表示する |
 | [CountdownFlare](https://github.com/xozpLe4f/CountdownFlare) | 戦闘開始カウントを、動きのある演出と小数点つきで表示する |
 | [HotbarGlass](https://github.com/xozpLe4f/HotbarGlass) | ホットバーのアイコンにガラスをかぶせ、押したときの演出を付ける |
+| [GaugeFlash](https://github.com/xozpLe4f/GaugeFlash) | ターゲットのHPバーと詠唱バーを、閃光と残りHPの数がついた見た目に置き換える |
 
 **FF14の利用規約は、外部ツールの使用を禁止しています。** 自己責任でお使いください。導入の前に、それぞれのページの注意も読んでください。
 

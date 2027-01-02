@@ -137,5 +137,41 @@
     "DownloadLinkInstall": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip",
     "DownloadLinkUpdate": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip",
     "DownloadLinkTesting": "https://github.com/xozpLe4f/HotbarGlass/releases/download/v1.0.0/HotbarGlass.zip"
+  },
+  {
+    "Author": "xozpLe4f",
+    "Name": "GaugeFlash",
+    "InternalName": "GaugeFlash",
+    "AssemblyVersion": "1.0.0.0",
+    "MinimumDalamudVersion": "15.0.5.0",
+    "Description": "Replaces the HP bar and cast bar of the enemy you target, on your own screen only. A flash shows every part that is cut off, and the remaining HP runs down smoothly. It also shows the exact remaining HP and the percentage to two decimals, which the standard bar does not. You can turn both off.\n\nType /gflash to open the settings, where you can choose one of four designs and change the color, length, text size, position, and more. /gflash off brings back the standard bars. It does nothing in PvP. You can switch between English and Japanese under \"language\".\n\nターゲットした敵のHPバーと詠唱バーの見た目を、自分の画面だけで置き換えます。削れた分だけ閃光が出て、残りHPの数が滑らかに減ります。標準のバーには出ない、残りHPの正確な数と、小数点第二位までの%も出ます。どちらも消せます。\n\n「/gflash」で設定画面を開き、4種類のデザイン、色、長さ、文字の大きさ、場所などを選べます。「/gflash off」で標準のバーに戻せます。PvPでは何もしません。言語は「language」で、日本語と英語を切り替えられます。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "target",
+      "hp bar",
+      "cast bar",
+      "ターゲット",
+      "詠唱バー"
+    ],
+    "CategoryTags": [
+      "ui"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Gives the HP bar and cast bar of your target a new look with flashes and smooth numbers. / ターゲットのHPバーと詠唱バーを、閃光と滑らかに減る数字のついた見た目に置き換えます。",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/xozpLe4f/GaugeFlash",
+    "IconUrl": "https://raw.githubusercontent.com/xozpLe4f/GaugeFlash/main/images/icon.png",
+    "Changelog": "First public version.\n\n最初の公開版です。",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798858985,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/xozpLe4f/GaugeFlash/releases/download/v1.0.0/GaugeFlash.zip",
+    "DownloadLinkUpdate": "https://github.com/xozpLe4f/GaugeFlash/releases/download/v1.0.0/GaugeFlash.zip",
+    "DownloadLinkTesting": "https://github.com/xozpLe4f/GaugeFlash/releases/download/v1.0.0/GaugeFlash.zip"
   }
 ]
